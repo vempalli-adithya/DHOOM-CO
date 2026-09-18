@@ -1,0 +1,15 @@
+{
+  "name": "dhoom-and-co",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DHOOM & CO. fictional Indian streetwear storefront",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "6.3.5"
+  }
+}
