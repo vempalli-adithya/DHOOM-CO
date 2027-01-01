@@ -1,14 +1,18 @@
-# ✨ Cosmicara
+# 👕 DHOOM & CO.
 
-Cosmicara is a fashion brand storefront designed to showcase stylish clothing through a modern and visually appealing online shopping experience.
+DHOOM & CO. is an Indian streetwear storefront featuring bold fashion, modern designs, and an interactive shopping experience.
+
+**Wear Your Plot Twist.**
 
 ## ✨ Features
 
-- 👗 Fashion collections
-- 🛍️ Product browsing
-- 🔍 Product search
-- 🎨 Modern brand design
-- 📱 Mobile friendly layout
+- 👕 Streetwear product catalogue
+- 🛍️ Shopping cart
+- 🔍 Product search and category filters
+- 📏 Size selection
+- 🖼️ Product quick view
+- 📱 Responsive design
+- 🎨 Bold fashion branding
 
 ## 🛠️ Tech Stack
 
@@ -17,6 +21,7 @@ Cosmicara is a fashion brand storefront designed to showcase stylish clothing th
 - JavaScript
 - Vite
 - Node.js
+- Vercel
 
 ## 🚀 Quick Start
 
@@ -26,7 +31,7 @@ Cosmicara is a fashion brand storefront designed to showcase stylish clothing th
 npm install
 ```
 
-### 2. Start the Project
+### 2. Run Locally
 
 ```bash
 npm run dev
@@ -40,12 +45,30 @@ Open the localhost link shown in your terminal.
 npm run build
 ```
 
+### 4. Preview the Build
+
+```bash
+npm run preview
+```
+
 ## 🌐 Deployment
 
-Connect the repository to Vercel and configure the build command.
+Deploy the project on Vercel using the following build command.
 
 ```bash
 npm run build
+```
+
+## 📂 Project Structure
+
+```text
+DHOOM-CO/
+├── index.html
+├── package.json
+├── package-lock.json
+├── scripts/
+│   └── build.mjs
+└── README.md
 ```
 
 ## 👤 Project Owner
@@ -54,6 +77,6 @@ Vempalli Adithya
 
 GitHub: [vempalli-adithya](https://github.com/vempalli-adithya)
 
-## 🌟 Brand Motto
+## 🔥 Brand Motto
 
-Style Beyond the Ordinary.
+Wear Your Plot Twist.
